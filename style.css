@@ -2,4 +2,5 @@
     width: 100px;
     height: 100px;
     background: rgb(243, 12, 12);
+    border-radius: 50%;
 }
